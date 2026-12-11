@@ -1,4 +1,4 @@
-# Paruuu Birthday Website
+# Birthday Website
 
 React + Vite + Framer Motion. Run: `npm install` then `npm run dev`.
 
